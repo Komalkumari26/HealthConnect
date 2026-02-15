@@ -9,5 +9,4 @@ public class HealthConnectApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(HealthConnectApplication.class, args);
 	}
-
 }
